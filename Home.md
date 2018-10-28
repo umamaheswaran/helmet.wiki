@@ -1,6 +1,3 @@
-Welcome to the helmet wiki!
-
-
 Machine Learning Online sessions
 
 [Session 1 Machine learning introduction](https://zoom.us/recording/share/SPhxpCDDFo4sr4IHoBQhfcBHUginiPj9WoFcJfVQurawIumekTziMw)
